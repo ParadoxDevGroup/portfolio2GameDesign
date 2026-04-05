@@ -1,0 +1,26 @@
+{
+  "name": "personal-portfolio",
+  "version": "1.0.0",
+  "description": "A showcase of my Roblox scripting projects and creations.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ParadoxDevGroup/roblox-scripting-portfolio-2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ParadoxDevGroup/roblox-scripting-portfolio-2026/issues"
+  },
+  "homepage": "https://github.com/ParadoxDevGroup/roblox-scripting-portfolio-2026#readme",
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}

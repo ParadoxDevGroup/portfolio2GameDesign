@@ -1,0 +1,21 @@
+{
+  "name": "kinatagamedev",
+  "alias": [
+    "kinatagamedev.vercel.app"
+  ],
+  "public": true,
+  "cleanUrls": true,
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "all" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
+}
